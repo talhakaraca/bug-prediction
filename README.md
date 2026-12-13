@@ -1,7 +1,7 @@
 # Effort-Aware Defect Prediction: Comparing TabPFN v2 with Simple Size-Based Rankings
 
 YPZ5015 (Yazılım Test Sürecinin Optimizasyonu İçin Yapay Zekâ Yöntemleri) dersi proje çalışmasının kodu:
-veri seti analizi ve araştırma makalesinin deneyleri. Bu depoda yalnız kod, veri ve
+veri seti analizi ve araştırma makalesinin deneyleri. Bu repoda sadece kod, veri ve
 kodun ürettiği sonuçlar vardır.
 
 ## Klasör yapısı
