@@ -1,8 +1,8 @@
 # YPZ5015 – Bug Prediction Dataset
 
 YPZ5015 (Yazılım Test Sürecinin Optimizasyonu İçin Yapay Zekâ Yöntemleri) dersi proje çalışmasının kodu:
-veri seti analizi (Ödev 1) ve araştırma makalesinin deneyleri (Ödev 2). Bu depoda yalnız kod, veri ve
-kodun ürettiği sonuçlar vardır. Rapor ve makale belgeleri (Word, LaTeX, PDF) depoda yer almaz.
+veri seti analizi ve araştırma makalesinin deneyleri. Bu depoda yalnız kod, veri ve
+kodun ürettiği sonuçlar vardır.
 
 ## Klasör yapısı
 
