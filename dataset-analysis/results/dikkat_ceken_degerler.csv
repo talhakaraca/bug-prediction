@@ -1,0 +1,9 @@
+,sınıf sayısı,hatalı oranı (%)
+numberOfLinesOfCode = 0,132,7.575757575757576
+  ↳ hiç metodu yok (numberOfMethods = 0),61,14.754098360655737
+  ↳ metodu var ama wmc = 0,71,1.4084507042253522
+değişiklik geçmişi yok (numberOfVersionsUntil = 0),22,9.090909090909092
+negatif code churn (codeChurnUntil < 0),1092,12.362637362637363
+"yaşı, sistemindeki en büyük yaşa eşit",552,30.07246376811594
+paket veya sınıf adı test kodunu gösteren sınıflar,111,1.8018018018018018
+Equinox 'substitutes' paketindeki sınıflar,20,0.0

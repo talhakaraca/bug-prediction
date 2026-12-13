@@ -1,0 +1,11 @@
+çıkarılan özellik,grup,VIF
+cbo,Kaynak kod (CK+OO),429.74893130022855
+CvsLinEntropy,Değişiklik entropisi,244.27341224699532
+linesAddedUntil,Değişiklik (süreç),154.4045139869033
+numberOfBugsFoundUntil,Geçmiş hatalar,72.04550875900357
+maxLinesAddedUntil,Değişiklik (süreç),36.32617485749947
+numberOfAttributes,Kaynak kod (CK+OO),19.802456209593206
+numberOfLinesOfCode,Kaynak kod (CK+OO),14.54371770063935
+numberOfMethods,Kaynak kod (CK+OO),14.226447231080767
+numberOfNonTrivialBugsFoundUntil,Geçmiş hatalar,13.831305922704301
+avgLinesRemovedUntil,Değişiklik (süreç),10.149390170477627

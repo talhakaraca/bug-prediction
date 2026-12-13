@@ -1,0 +1,10 @@
+,kuralı ihlal eden satır
+maxLinesAddedUntil ≤ linesAddedUntil,0
+maxLinesRemovedUntil ≤ linesRemovedUntil,0
+numberOfFixesUntil ≤ numberOfVersionsUntil,0
+numberOfAuthorsUntil ≤ numberOfVersionsUntil,0
+weightedAgeWithRespectTo ≤ ageWithRespectTo,0
+public + private metot ≤ numberOfMethods,0
+public + private alan ≤ numberOfAttributes,0
+geçmiş hata alt türleri ≤ numberOfBugsFoundUntil,0
+hedef alt türleri ≤ bugs,0

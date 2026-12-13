@@ -1,0 +1,7 @@
+,sağlandığı satır oranı (%)
+codeChurnUntil = linesAddedUntil − linesRemovedUntil,100.0
+avgCodeChurnUntil = avgLinesAddedUntil − avgLinesRemovedUntil,100.0
+avgLinesAddedUntil = linesAddedUntil / numberOfVersionsUntil,100.0
+avgLinesRemovedUntil = linesRemovedUntil / numberOfVersionsUntil,100.0
+lcom = numberOfMethods × (numberOfMethods − 1) / 2,100.0
+cbo = fanIn + fanOut,86.87395270899275

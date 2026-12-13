@@ -1,0 +1,6 @@
+system,numberOfLinesOfCode,numberOfVersionsUntil,ageWithRespectTo,CvsLogEntropy
+eclipse,75.0,30.0,329.143,0.325267
+equinox,45.0,6.0,127.857,0.108468
+lucene,39.0,3.0,136.0,0.101164
+mylyn,38.0,6.0,48.8571,9.15394
+pde,52.0,8.0,149.143,0.194515

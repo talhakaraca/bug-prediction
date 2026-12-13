@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Rapor ve makale belgeleri depoda tutulmaz: LaTeX kaynağı, PDF ve Word dosyaları
+paper/makale/
+*.pdf
+*.docx

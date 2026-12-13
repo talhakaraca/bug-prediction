@@ -1,0 +1,156 @@
+sistem,grup,dosya,tür,bayt,satır,sütun
+eclipse,biweekly-ck-values,eclipse-class-cbo.csv,CSV,479491,1041,91
+eclipse,biweekly-ck-values,eclipse-class-dit.csv,CSV,447532,1041,91
+eclipse,biweekly-ck-values,eclipse-class-lcom.csv,CSV,533499,1041,91
+eclipse,biweekly-ck-values,eclipse-class-noc.csv,CSV,448435,1041,91
+eclipse,biweekly-ck-values,eclipse-class-rfc.csv,CSV,696931,1041,91
+eclipse,biweekly-ck-values,eclipse-class-wmc.csv,CSV,684962,1041,91
+eclipse,biweekly-oo-values,eclipse-class-fanIn.csv,CSV,456999,1041,91
+eclipse,biweekly-oo-values,eclipse-class-fanOut.csv,CSV,468756,1041,91
+eclipse,biweekly-oo-values,eclipse-class-numberOfAttributes.csv,CSV,462129,1041,91
+eclipse,biweekly-oo-values,eclipse-class-numberOfAttributesInherited.csv,CSV,517456,1041,91
+eclipse,biweekly-oo-values,eclipse-class-numberOfLinesOfCode.csv,CSV,731503,1041,91
+eclipse,biweekly-oo-values,eclipse-class-numberOfMethods.csv,CSV,651280,1041,91
+eclipse,biweekly-oo-values,eclipse-class-numberOfMethodsInherited.csv,CSV,519347,1041,91
+eclipse,biweekly-oo-values,eclipse-class-numberOfPrivateAttributes.csv,CSV,450705,1041,91
+eclipse,biweekly-oo-values,eclipse-class-numberOfPrivateMethods.csv,CSV,450271,1041,91
+eclipse,biweekly-oo-values,eclipse-class-numberOfPublicAttributes.csv,CSV,619605,1041,91
+eclipse,biweekly-oo-values,eclipse-class-numberOfPublicMethods.csv,CSV,466802,1041,91
+eclipse,sınıf düzeyi,bug-metrics.csv,CSV,103742,997,11
+eclipse,sınıf düzeyi,change-metrics.csv,CSV,191028,997,21
+eclipse,churn,churn.csv,CSV,163736,997,23
+eclipse,churn,exp-churn.csv,CSV,209383,997,23
+eclipse,churn,lin-churn.csv,CSV,209165,997,23
+eclipse,churn,log-churn.csv,CSV,203869,997,23
+eclipse,churn,weighted-churn.csv,CSV,172483,997,23
+eclipse,sınıf düzeyi,complexity-code-change.csv,CSV,117979,997,6
+eclipse,entropy,ent.csv,CSV,195100,997,23
+eclipse,entropy,exp-ent.csv,CSV,209958,997,23
+eclipse,entropy,lin-ent.csv,CSV,211017,997,23
+eclipse,entropy,log-ent.csv,CSV,204807,997,23
+eclipse,entropy,weighted-ent.csv,CSV,206013,997,23
+eclipse,sınıf düzeyi,single-version-ck-oo.csv,CSV,168708,997,23
+equinox,biweekly-ck-values,equinox-class-cbo.csv,CSV,212926,444,92
+equinox,biweekly-ck-values,equinox-class-dit.csv,CSV,204342,444,92
+equinox,biweekly-ck-values,equinox-class-lcom.csv,CSV,224592,444,92
+equinox,biweekly-ck-values,equinox-class-noc.csv,CSV,204342,444,92
+equinox,biweekly-ck-values,equinox-class-rfc.csv,CSV,268943,444,92
+equinox,biweekly-ck-values,equinox-class-wmc.csv,CSV,265394,444,92
+equinox,biweekly-oo-values,equinox-class-fanIn.csv,CSV,205956,444,92
+equinox,biweekly-oo-values,equinox-class-fanOut.csv,CSV,210523,444,92
+equinox,biweekly-oo-values,equinox-class-numberOfAttributes.csv,CSV,209600,444,92
+equinox,biweekly-oo-values,equinox-class-numberOfAttributesInherited.csv,CSV,205231,444,92
+equinox,biweekly-oo-values,equinox-class-numberOfLinesOfCode.csv,CSV,275755,444,92
+equinox,biweekly-oo-values,equinox-class-numberOfMethods.csv,CSV,257333,444,92
+equinox,biweekly-oo-values,equinox-class-numberOfMethodsInherited.csv,CSV,217311,444,92
+equinox,biweekly-oo-values,equinox-class-numberOfPrivateAttributes.csv,CSV,206893,444,92
+equinox,biweekly-oo-values,equinox-class-numberOfPrivateMethods.csv,CSV,205632,444,92
+equinox,biweekly-oo-values,equinox-class-numberOfPublicAttributes.csv,CSV,249229,444,92
+equinox,biweekly-oo-values,equinox-class-numberOfPublicMethods.csv,CSV,208523,444,92
+equinox,sınıf düzeyi,bug-metrics.csv,CSV,31415,324,11
+equinox,sınıf düzeyi,change-metrics.csv,CSV,57126,324,21
+equinox,churn,churn.csv,CSV,50926,324,23
+equinox,churn,exp-churn.csv,CSV,61811,324,23
+equinox,churn,lin-churn.csv,CSV,61937,324,23
+equinox,churn,log-churn.csv,CSV,60448,324,23
+equinox,churn,weighted-churn.csv,CSV,52356,324,23
+equinox,sınıf düzeyi,complexity-code-change.csv,CSV,33111,324,6
+equinox,entropy,ent.csv,CSV,57772,324,23
+equinox,entropy,exp-ent.csv,CSV,61856,324,23
+equinox,entropy,lin-ent.csv,CSV,62093,324,23
+equinox,entropy,log-ent.csv,CSV,60593,324,23
+equinox,entropy,weighted-ent.csv,CSV,59674,324,23
+equinox,sınıf düzeyi,single-version-ck-oo.csv,CSV,52013,324,23
+lucene,biweekly-ck-values,lucene-class-cbo.csv,CSV,448454,889,100
+lucene,biweekly-ck-values,lucene-class-dit.csv,CSV,435907,889,100
+lucene,biweekly-ck-values,lucene-class-lcom.csv,CSV,468024,889,100
+lucene,biweekly-ck-values,lucene-class-noc.csv,CSV,436758,889,100
+lucene,biweekly-ck-values,lucene-class-rfc.csv,CSV,577473,889,100
+lucene,biweekly-ck-values,lucene-class-wmc.csv,CSV,566437,889,100
+lucene,biweekly-oo-values,lucene-class-fanIn.csv,CSV,440558,889,100
+lucene,biweekly-oo-values,lucene-class-fanOut.csv,CSV,441046,889,100
+lucene,biweekly-oo-values,lucene-class-numberOfAttributes.csv,CSV,442412,889,100
+lucene,biweekly-oo-values,lucene-class-numberOfAttributesInherited.csv,CSV,438495,889,100
+lucene,biweekly-oo-values,lucene-class-numberOfLinesOfCode.csv,CSV,593918,889,100
+lucene,biweekly-oo-values,lucene-class-numberOfMethods.csv,CSV,551015,889,100
+lucene,biweekly-oo-values,lucene-class-numberOfMethodsInherited.csv,CSV,472330,889,100
+lucene,biweekly-oo-values,lucene-class-numberOfPrivateAttributes.csv,CSV,439815,889,100
+lucene,biweekly-oo-values,lucene-class-numberOfPrivateMethods.csv,CSV,438608,889,100
+lucene,biweekly-oo-values,lucene-class-numberOfPublicAttributes.csv,CSV,538592,889,100
+lucene,biweekly-oo-values,lucene-class-numberOfPublicMethods.csv,CSV,442863,889,100
+lucene,sınıf düzeyi,bug-metrics.csv,CSV,65272,691,11
+lucene,sınıf düzeyi,change-metrics.csv,CSV,114962,691,21
+lucene,churn,churn.csv,CSV,106177,691,23
+lucene,churn,exp-churn.csv,CSV,126142,691,23
+lucene,churn,lin-churn.csv,CSV,125713,691,23
+lucene,churn,log-churn.csv,CSV,124636,691,23
+lucene,churn,weighted-churn.csv,CSV,108831,691,23
+lucene,sınıf düzeyi,complexity-code-change.csv,CSV,74586,691,6
+lucene,entropy,ent.csv,CSV,120219,691,23
+lucene,entropy,exp-ent.csv,CSV,126938,691,23
+lucene,entropy,lin-ent.csv,CSV,127593,691,23
+lucene,entropy,log-ent.csv,CSV,124950,691,23
+lucene,entropy,weighted-ent.csv,CSV,125495,691,23
+lucene,sınıf düzeyi,single-version-ck-oo.csv,CSV,108763,691,23
+mylyn,biweekly-ck-values,mylyn-class-cbo.csv,CSV,1397043,2564,100
+mylyn,biweekly-ck-values,mylyn-class-dit.csv,CSV,1379583,2564,100
+mylyn,biweekly-ck-values,mylyn-class-lcom.csv,CSV,1428127,2564,100
+mylyn,biweekly-ck-values,mylyn-class-noc.csv,CSV,1379902,2564,100
+mylyn,biweekly-ck-values,mylyn-class-rfc.csv,CSV,1566555,2564,100
+mylyn,biweekly-ck-values,mylyn-class-wmc.csv,CSV,1549388,2564,100
+mylyn,biweekly-oo-values,mylyn-class-fanIn.csv,CSV,1385007,2564,100
+mylyn,biweekly-oo-values,mylyn-class-fanOut.csv,CSV,1389603,2564,100
+mylyn,biweekly-oo-values,mylyn-class-numberOfAttributes.csv,CSV,1388534,2564,100
+mylyn,biweekly-oo-values,mylyn-class-numberOfAttributesInherited.csv,CSV,1380572,2564,100
+mylyn,biweekly-oo-values,mylyn-class-numberOfLinesOfCode.csv,CSV,1589235,2564,100
+mylyn,biweekly-oo-values,mylyn-class-numberOfMethods.csv,CSV,1532818,2564,100
+mylyn,biweekly-oo-values,mylyn-class-numberOfMethodsInherited.csv,CSV,1407046,2564,100
+mylyn,biweekly-oo-values,mylyn-class-numberOfPrivateAttributes.csv,CSV,1384982,2564,100
+mylyn,biweekly-oo-values,mylyn-class-numberOfPrivateMethods.csv,CSV,1380957,2564,100
+mylyn,biweekly-oo-values,mylyn-class-numberOfPublicAttributes.csv,CSV,1515628,2564,100
+mylyn,biweekly-oo-values,mylyn-class-numberOfPublicMethods.csv,CSV,1392459,2564,100
+mylyn,sınıf düzeyi,bug-metrics.csv,CSV,212234,1862,11
+mylyn,sınıf düzeyi,change-metrics.csv,CSV,358129,1862,21
+mylyn,churn,churn.csv,CSV,321815,1862,23
+mylyn,churn,exp-churn.csv,CSV,367003,1862,23
+mylyn,churn,lin-churn.csv,CSV,367547,1862,23
+mylyn,churn,log-churn.csv,CSV,364893,1862,23
+mylyn,churn,weighted-churn.csv,CSV,326359,1862,23
+mylyn,sınıf düzeyi,complexity-code-change.csv,CSV,224735,1862,6
+mylyn,entropy,ent.csv,CSV,355069,1862,23
+mylyn,entropy,exp-ent.csv,CSV,369689,1862,23
+mylyn,entropy,lin-ent.csv,CSV,372832,1862,23
+mylyn,entropy,log-ent.csv,CSV,366320,1862,23
+mylyn,entropy,weighted-ent.csv,CSV,370613,1862,23
+mylyn,sınıf düzeyi,single-version-ck-oo.csv,CSV,327836,1862,23
+pde,biweekly-ck-values,pde-class-cbo.csv,CSV,991175,1924,98
+pde,biweekly-ck-values,pde-class-dit.csv,CSV,948462,1924,98
+pde,biweekly-ck-values,pde-class-lcom.csv,CSV,1049491,1924,98
+pde,biweekly-ck-values,pde-class-noc.csv,CSV,949401,1924,98
+pde,biweekly-ck-values,pde-class-rfc.csv,CSV,1280175,1924,98
+pde,biweekly-ck-values,pde-class-wmc.csv,CSV,1247703,1924,98
+pde,biweekly-oo-values,pde-class-fanIn.csv,CSV,956604,1924,98
+pde,biweekly-oo-values,pde-class-fanOut.csv,CSV,976434,1924,98
+pde,biweekly-oo-values,pde-class-numberOfAttributes.csv,CSV,958244,1924,98
+pde,biweekly-oo-values,pde-class-numberOfAttributesInherited.csv,CSV,957367,1924,98
+pde,biweekly-oo-values,pde-class-numberOfLinesOfCode.csv,CSV,1317184,1924,98
+pde,biweekly-oo-values,pde-class-numberOfMethods.csv,CSV,1217176,1924,98
+pde,biweekly-oo-values,pde-class-numberOfMethodsInherited.csv,CSV,1009967,1924,98
+pde,biweekly-oo-values,pde-class-numberOfPrivateAttributes.csv,CSV,954310,1924,98
+pde,biweekly-oo-values,pde-class-numberOfPrivateMethods.csv,CSV,955065,1924,98
+pde,biweekly-oo-values,pde-class-numberOfPublicAttributes.csv,CSV,1176290,1924,98
+pde,biweekly-oo-values,pde-class-numberOfPublicMethods.csv,CSV,967603,1924,98
+pde,sınıf düzeyi,bug-metrics.csv,CSV,164812,1497,11
+pde,sınıf düzeyi,change-metrics.csv,CSV,289477,1497,21
+pde,churn,churn.csv,CSV,254861,1497,23
+pde,churn,exp-churn.csv,CSV,318507,1497,23
+pde,churn,lin-churn.csv,CSV,318443,1497,23
+pde,churn,log-churn.csv,CSV,309930,1497,23
+pde,churn,weighted-churn.csv,CSV,265511,1497,23
+pde,sınıf düzeyi,complexity-code-change.csv,CSV,187372,1497,6
+pde,entropy,ent.csv,CSV,297593,1497,23
+pde,entropy,exp-ent.csv,CSV,319362,1497,23
+pde,entropy,lin-ent.csv,CSV,320489,1497,23
+pde,entropy,log-ent.csv,CSV,311117,1497,23
+pde,entropy,weighted-ent.csv,CSV,313281,1497,23
+pde,sınıf düzeyi,single-version-ck-oo.csv,CSV,260094,1497,23
