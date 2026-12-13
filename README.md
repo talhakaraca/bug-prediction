@@ -13,7 +13,7 @@ bug-prediction/
 │   ├── odev1_veri_analizi.ipynb  Keşifsel ve istatistiksel veri analizi (notebook)
 │   ├── figures/                  Notebook'un ürettiği şekiller (PNG)
 │   └── results/                  Notebook'un ürettiği tablolar (CSV)
-├── paper/                        Makale deneyleri: TabPFN v2 ile çabaya duyarlı hata tahmini (Ödev 2)
+├── paper-code/                   Makale deneyleri: TabPFN v2 ile çabaya duyarlı hata tahmini (Ödev 2)
 │   ├── data.py                   Ham tabloları okur, birleştirir ve metrik ailelerini tanımlar
 │   ├── metrics.py                Klasik ve çabaya duyarlı ölçütler, sıralamalar
 │   ├── experiment.py             TabPFN deneyleri; her test sınıfının olasılığını kaydeder
@@ -59,11 +59,11 @@ Notebook'u açtıktan sonra *Kernel → Restart & Run All* ile baştan sona çal
 Notebook ham veriyi proje kökündeki `data/raw/` klasöründen okur; şekilleri `dataset-analysis/figures/`,
 tabloları `dataset-analysis/results/` klasörüne yeniden yazar.
 
-## Makale deneyleri (`paper/`)
+## Makale deneyleri (`paper-code/`)
 
 ```bash
-python paper/experiment.py      # TabPFN deneyleri (GPU varsa onu kullanır)
-python paper/analysis.py        # ölçütler, istatistiksel testler ve şekiller
+python paper-code/experiment.py      # TabPFN deneyleri (GPU varsa onu kullanır)
+python paper-code/analysis.py        # ölçütler, istatistiksel testler ve şekiller
 ```
 
 - **Model:** TabPFN v2 (önceden eğitilmiş tablo modeli; hiperparametre ayarı gerektirmez). Ağırlıklar ilk
@@ -76,13 +76,13 @@ python paper/analysis.py        # ölçütler, istatistiksel testler ve şekille
 - **Süre:** NVIDIA RTX 4070 ile yaklaşık 30 dakika. CPU'da çok daha uzun sürer.
 - **Kullanılan sürümler:** tabpfn 10.3.0, PyTorch 2.11 (CUDA 12.6). GPU ve CPU sonuçları çok az farklı
   olabilir.
-- `experiment.py` her katın olasılıklarını hemen `paper/results/predictions.csv.gz` dosyasına ekler. Çalışma
+- `experiment.py` her katın olasılıklarını hemen `paper-code/results/predictions.csv.gz` dosyasına ekler. Çalışma
   yarıda kalırsa aynı komut kaldığı yerden sürer. Bütün sonuçları baştan üretmek için `predictions.csv.gz` ve
   `fit_times.csv` dosyalarını silin.
-- Yalnızca bazı ayarlar ya da sistemler: `python paper/experiment.py --settings full --systems lucene`
+- Yalnızca bazı ayarlar ya da sistemler: `python paper-code/experiment.py --settings full --systems lucene`
 - `analysis.py` şekilleri PDF ve PNG olarak kaydeder. Depoda yalnız PNG dosyaları tutulur (`.gitignore`).
 
-### Sonuç dosyaları (`paper/results/`)
+### Sonuç dosyaları (`paper-code/results/`)
 
 | Dosya | İçerik |
 |---|---|

@@ -9,8 +9,8 @@ Test sınıflarının olasılıkları results/predictions.csv.gz dosyasına, eğ
 dosyasına eklenir. Ölçütler bu olasılıklardan analysis.py ile hesaplanır. Yarıda kalan bir çalıştırma aynı
 komutla kaldığı yerden sürer.
 
-Usage:  python paper/experiment.py                              (bütün ayarlar; GPU varsa onu kullanır)
-        python paper/experiment.py --settings full --systems lucene
+Usage:  python paper-code/experiment.py                         (bütün ayarlar; GPU varsa onu kullanır)
+        python paper-code/experiment.py --settings full --systems lucene
 """
 import argparse
 import time

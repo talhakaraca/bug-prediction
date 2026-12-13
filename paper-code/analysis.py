@@ -3,7 +3,7 @@
 Input:   results/predictions.csv.gz ve results/fit_times.csv (experiment.py çıktıları)
 Output:  results/ klasöründe ölçüt ve test tabloları, figures/ klasöründe şekiller (PDF ve PNG)
 
-Usage:   python paper/analysis.py
+Usage:   python paper-code/analysis.py
 """
 from pathlib import Path
 
