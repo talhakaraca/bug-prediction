@@ -61,6 +61,10 @@ tabloları `dataset-analysis/results/` klasörüne yeniden yazar.
 
 ## Makale deneyleri (`paper-code/`)
 
+![Deney tasarımı](paper-code/figures/fig_experimental_design.png)
+
+*Deney tasarımı (makaledeki Şekil 1). Bütün ayarlar aynı 250 test katını kullanır.*
+
 ```bash
 python paper-code/experiment.py      # TabPFN deneyleri (GPU varsa onu kullanır)
 python paper-code/analysis.py        # ölçütler, istatistiksel testler ve şekiller
