@@ -58,6 +58,7 @@ def subsample(train_idx, y, fraction, seed):
     Aynı tohumla her sınıf etiketinin karıştırılmış sırasının başı alındığı için küçük alt kümeler büyüklerin
     içindedir (%10 ⊂ %25 ⊂ %50); öğrenme eğrisi bu sayede daha az gürültülüdür.
     """
+    
     if fraction == 1.0:
         return train_idx
     rng = np.random.default_rng(seed)

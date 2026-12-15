@@ -112,9 +112,9 @@ def summary_table(fm):
 
 def compare(fm, family, pairs, metrics):
     """Eşleştirilmiş karşılaştırmalar; Holm düzeltmesi her ölçütte bu ailenin bütün testlerine uygulanır.
-
-    pairs: [(A, B), ...]; A ve B (ayar, sıralama) ikilileridir. Fark A − B olarak verilir.
+        pairs: [(A, B), ...]; A ve B (ayar, sıralama) ikilileridir. Fark A − B olarak verilir.
     """
+    
     rows = []
     for metric in metrics:
         block = []
@@ -151,6 +151,8 @@ def all_tests(fm):
         compare(fm, "training-vs-references", [((s, "TabPFN"), ("full", r)) for s in learning
                                                for r in ["ManualUp", "ManualDown"]], ["AUC", "PR-AUC", *EFFORT]),
         compare(fm, "features", [((s, "TabPFN"), full) for s in families], CLASSICAL + EFFORT),
+        compare(fm, "features-vs-references", [((s, "TabPFN"), ("full", r)) for s in families if s.startswith("only-")
+                                               for r in ["ManualUp", "ManualDown"]], ["AUC", "PR-AUC", *EFFORT]),
     ], ignore_index=True)
 
 
@@ -166,6 +168,7 @@ def save(fig, name):
 
 def mean_lift_curves(pred, grid=np.linspace(0, 1, 201)):
     """Ana ayarın 250 katı üzerinden ortalama birikimli kazanç (lift) eğrileri; iki çaba modeli için."""
+
     curves = {"LOC": {}, "class": {}}
     for (system, repeat, fold), g in pred[pred.setting == "full"].groupby(FOLD_KEYS):
         loc = np.maximum(g["numberOfLinesOfCode"].to_numpy(dtype=float), 1)
@@ -187,6 +190,7 @@ def mean_lift_curves(pred, grid=np.linspace(0, 1, 201)):
 
 def draw_lift(pred):
     """Şekil: ortalama birikimli kazanç eğrileri ve %20 bütçe çizgisi."""
+
     grid, curves = mean_lift_curves(pred)
     fig, axes = plt.subplots(1, 2, figsize=(7.16, 2.9), sharey=True)
     labels = {"TabPFN": "TabPFN (CBS+)", "TabPFN (p only)": "TabPFN (probability only)"}
@@ -219,6 +223,7 @@ def present(summary):
 def draw_learning(summary):
     """Şekil: eğitim verisinin payına göre AUC ve Recall@20%; kesikli çizgi, eğitim verisi gerektirmeyen en güçlü
     basit sıralamanın ortalamasıdır."""
+
     shares = [*[round(100 * f) for f in FRACTIONS], 100]
     settings = [*[f"train-{s}" for s in shares[:-1]], "full"]
     colors = ["#1b9e77", "#e6ab02", "#66a61e", "#e7298a", "#a6761d"]  # basit sıralamaların renklerinden farklı

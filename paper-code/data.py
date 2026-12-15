@@ -1,4 +1,5 @@
-"""Bug Prediction Dataset'in sınıf düzeyindeki dört tablosunu tek bir analiz tablosunda birleştirir.
+"""
+Bug Prediction Dataset'in sınıf düzeyindeki dört tablosunu tek bir analiz tablosunda birleştirir.
 
 Her tablo bir özellik ailesidir: kaynak kod metrikleri, değişim geçmişi, geçmiş hatalar ve değişim entropisi.
 """
